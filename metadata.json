@@ -1,0 +1,6 @@
+{
+  "name": "Car Free Day Arjawinangun",
+  "description": "Aplikasi resmi pemantau rute jalanan, jadwal kegiatan real-time, notifikasi penutupan jalan, navigasi parkir terdekat, dan berbagi momen Car Free Day Arjawinangun.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

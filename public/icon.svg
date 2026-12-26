@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#137547" />
+      <stop offset="100%" stop-color="#0B472B" />
+    </linearGradient>
+    <linearGradient id="sun" x1="256" y1="100" x2="256" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded full-bleed emerald background -->
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+
+  <!-- Subtle sunlit ring -->
+  <circle cx="256" cy="216" r="132" fill="#FFFFFF" opacity="0.08" />
+
+  <!-- Morning Sun -->
+  <circle cx="256" cy="176" r="56" fill="url(#sun)" />
+
+  <!-- Rolling Green Hills -->
+  <path d="M56 320 Q150 220 264 294 Q360 218 456 296 L456 384 Q456 456 384 456 L128 456 Q56 456 56 384 Z" fill="#2E965B" />
+  <path d="M56 350 Q180 278 300 338 Q396 292 456 332 L456 384 Q456 456 384 456 L128 456 Q56 456 56 384 Z" fill="#1C7C47" />
+
+  <!-- White Clean Car-Free Road Path -->
+  <path d="M230 286 L282 286 L360 456 L152 456 Z" fill="#F4F8F5" />
+  <path d="M256 306 L256 436" stroke="#0E5A36" stroke-width="10" stroke-dasharray="22 18" stroke-linecap="round" />
+
+  <!-- Arjawinangun Monument Icon -->
+  <g transform="translate(340, 122)" fill="#FFFFFF" opacity="0.95">
+    <rect x="14" y="48" width="24" height="52" rx="3" />
+    <rect x="8" y="96" width="36" height="10" rx="3" />
+    <path d="M17 48 L22 14 L30 14 L35 48 Z" />
+    <path d="M26 2 L32 16 L20 16 Z" />
+  </g>
+
+  <!-- Stylized Cyclist / Leaf Emblem left -->
+  <g transform="translate(106, 178)">
+    <path d="M56 12 C22 18 8 48 16 80 C48 86 78 66 80 32 C76 20 68 14 56 12 Z" fill="#A7F3D0" />
+    <path d="M22 76 Q44 50 68 24" stroke="#0E5A36" stroke-width="6" stroke-linecap="round" fill="none" />
+  </g>
+</svg>
